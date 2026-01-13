@@ -4,7 +4,9 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**RLM-Graph** is an evolution of the **Recursive Language Model (RLM)** paradigm. It transforms unstructured text into a structured Knowledge Graph, enabling a "curious agent" to explore, reason, and recurse over massive contexts with topological precision.
+**RLM-Graph** is an evolution of the **Recursive Language Model (RLM)** paradigm. 
+
+Original RLM, developed at MIT, allows LLMs to effectively manage potentially infinite contexts by using an agentic system that iteratively extracts relevant information from a vast external corpus. RLM-Graph takes this concept a step further: it replaces unstructured external text with a **deterministic Knowledge Graph**, enabling the "curious agent" to explore, reason, and recurse with topological precision.
 
 Based on the official RLM implementation: [alexzhang13/rlm](https://github.com/alexzhang13/rlm).
 
@@ -35,7 +37,7 @@ For a deep dive into our philosophy, see [Why We Move to RLM-Graph](why.md).
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/RLM-Graph.git
+git clone https://github.com/omardimarzio/RLM-Graph.git
 cd RLM-Graph
 
 # Install dependencies
